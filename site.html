@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoSabão - Transformando Óleo em Futuro</title>
+ 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header>
+        <nav class="nav-container">
+            <div class="logo">🌱 EcoSabão</div>
+            <ul class="nav-links">
+                <li><a href="#historia">Nossa História</a></li>
+                <li><a href="#loja">Comprar</a></li>
+                <li><a href="#doacao" class="btn-header">Doar Óleo</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Transformamos Poluição em Limpeza</h1>
+        <p>Coletamos óleo de cozinha usado que iria poluir nossos rios e o transformamos em sabão artesanal de alta qualidade, 100% biodegradável.</p>
+    </section>
+
+   
+    <section id="historia" class="historia">
+        <h2>Nossa História</h2>
+        <p>Tudo começou quando percebemos que um único litro de óleo descartado incorretamente pode contaminar até 25 mil litros de água pura. Não podíamos ficar parados. Decidimos criar uma rede de conscientização: nós recolhemos o óleo usado acumulado na sua casa ou comércio, evitamos o desastre ambiental e, através do processo de saponificação, damos uma nova vida a esse resíduo na forma de sabão em barra e líquido. O que era descarte vira sustentabilidade.</p>
+    </section>
+
+    
+    <section id="loja" class="loja">
+        <h2 style="text-align: center;">Nossos Sabões Artesanais</h2>
+        <div class="produtos-grid">
+            
+          
+            <div class="produto-card">
+                <div class="produto-img">🧼</div>
+                <h3>Sabão em Barra Tradicional</h3>
+                <p>Perfeito para louças e roupas. Rende o dobro do sabão comum.</p>
+                <div class="preco">R$ 5,00</div>
+                <button class="btn-comprar" onclick="comprarProduto('Sabão em Barra Tradicional')">Comprar Online</button>
+            </div>
+
+            <div class="produto-card">
+                <div class="produto-img">🌿</div>
+                <h3>Sabão com Toque de Alecrim</h3>
+                <p>Enriquecido com essência natural para um aroma fresco na limpeza.</p>
+                <div class="preco">R$ 7,50</div>
+                <button class="btn-comprar" onclick="comprarProduto('Sabão com Toque de Alecrim')">Comprar Online</button>
+            </div>
+
+            <div class="produto-card">
+                <div class="produto-img">🧴</div>
+                <h3>Detergente Líquido Eco</h3>
+                <p>Versão líquida concentrada para alta remoção de gorduras.</p>
+                <div class="preco">R$ 12,00</div>
+                <button class="btn-comprar" onclick="comprarProduto('Detergente Líquido Eco')">Comprar Online</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="doacao" class="doacao">
+        <h2>Agende sua Doação de Óleo</h2>
+        <p style="text-align: center; margin-bottom: 1.5rem; color: #666;">Junte seu óleo usado em uma garrafa PET e nós buscamos na sua casa!</p>
+        
+        <form id="formDoacao" onsubmit="enviarDoacao(event)">
+            <div class="form-grupo">
+                <label for="nome">Seu Nome:</label>
+                <input type="text" id="nome" required placeholder="Ex: Maria Silva">
+            </div>
+            
+            <div class="form-grupo">
+                <label for="endereco">Endereço de Retirada:</label>
+                <input type="text" id="endereco" required placeholder="Rua, Número e Bairro">
+            </div>
+
+            <div class="form-grupo">
+                <label for="quantidade">Quantidade aproximada (Litros):</label>
+                <select id="quantidade" required>
+                    <option value="1 a 2 litros">1 a 2 litros</option>
+                    <option value="3 a 5 litros">3 a 5 litros</option>
+                    <option value="Mais de 5 litros">Mais de 5 litros</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-enviar">Solicitar Coleta Gratuita</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoSabão. Todos os direitos reservados. Salvando a água, um óleo de cada vez.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
